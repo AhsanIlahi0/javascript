@@ -1,0 +1,2 @@
+let string = "This is a string with a newline character.\nAnd this is the next line."
+console.log(string[0]);
